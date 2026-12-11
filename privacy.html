@@ -10,15 +10,17 @@
 <main>
 <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Roviloop — Eat smarter. Move more. Build better habits.<br>Effective 12 October 2026</p>
+<p class="muted">Roviloop — finds the time in your week and gets you ready for the day that matters.<br>Effective 12 December 2026</p>
 
 <p>Roviloop is built to keep your data on your phone. This policy explains the small amount that leaves it, why, and how to delete it.</p>
 
 <h2>What stays on your phone</h2>
 <ul>
-<li>Your profile, goals, meals, weight, water, sleep and workouts.</li>
-<li>Run routes and GPS locations. Location is used only while a run is recording.</li>
-<li>Data read from or written to Apple Health. It is never sent to our servers.</li>
+<li>Your log: profile, goals, meals, weight, water, sleep and workouts. If you use the coach, a daily summary of it is sent to write your coaching (see below); the log itself stays here.</li>
+<li>Your week plan, missions and coach chat history.</li>
+<li>Run routes and precise GPS locations, recorded only while a run is recording.</li>
+<li>Your calendar. With your permission Roviloop reads when you are busy or free in the calendars you choose, on your phone, to place your workouts. Event titles, notes, places and attendees are never read into the app, nothing from your calendar is sent anywhere, and Roviloop never adds or changes events.</li>
+<li>Data read from or written to Apple Health. It is never sent to our servers as such.</li>
 </ul>
 <p>You can export this data from Profile → Privacy &amp; data.</p>
 
@@ -27,11 +29,13 @@
 <table>
 <thead><tr><th>Data</th><th>Why</th><th>Who handles it</th></tr></thead>
 <tbody>
-<tr><td>An anonymous account ID</td><td>Created the first time you scan a meal or join a challenge, so the app can count your scans and sync challenges. No sign-up is needed.</td><td>Supabase (our database host)</td></tr>
+<tr><td>An anonymous account ID</td><td>Created the first time you use the coach, scan a meal or join a challenge, so the app can count usage and sync challenges. No sign-up is needed.</td><td>Supabase (our database host)</td></tr>
 <tr><td>Email address (optional)</td><td>Only if you choose to save your account with an email, so you can sign in on another phone.</td><td>Supabase</td></tr>
 <tr><td>Display name</td><td>Shown to friends in challenges you join.</td><td>Supabase</td></tr>
 <tr><td>Challenge numbers</td><td>One number per day for each challenge you are in (for example kilometres run or workouts), so friends can see the leaderboard.</td><td>Supabase</td></tr>
-<tr><td>Scan counts</td><td>How many AI scans you have used, for the free allowance and the daily limit.</td><td>Supabase</td></tr>
+<tr><td>Usage counts</td><td>How many AI scans and coach messages you have used, for the free allowance and daily limits, the start of your free coaching week, and daily counts of which coach and mission features were used (counts and feature names only, no content).</td><td>Supabase</td></tr>
+<tr><td>Coaching summary (if you use the coach)</td><td>To write your challenge, daily message, meal comments and chat replies: your goal and first name, body details (height, weight, age range, sex), your coach setup answers, today’s activity, sleep and meal totals, your mission (type, name, date, phase), notes in “What your coach knows”, and the chat messages you send. You are asked for consent first and can choose what it includes. Roviloop doesn’t keep it beyond the reply.</td><td>Anthropic (Claude API), under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and commercial terms</td></tr>
+<tr><td>Approximate location (week plan with weather)</td><td>Your location rounded to about 1 km, to get the hourly forecast for your sessions. It is not stored with your account; forecasts are cached by rounded location for up to an hour.</td><td>Supabase, then Apple WeatherKit</td></tr>
 <tr><td>Meal photos you choose to scan</td><td>Sent to an AI model to estimate calories and macros. You are asked for consent before the first scan. Roviloop does not store the photo.</td><td>Anthropic (Claude API), under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and commercial terms</td></tr>
 <tr><td>Purchase history</td><td>Whether you have Roviloop Pro. Payment is handled by Apple; we never see your card details.</td><td>RevenueCat and Apple</td></tr>
 </tbody>
@@ -46,10 +50,12 @@
 </ul>
 
 <h2>AI estimates</h2>
-<p>Meal scans are estimates, not medical or dietary advice. Check with a health professional before making major changes to your diet or exercise.</p>
+<p>Meal scans are estimates, and coaching is general fitness guidance, not medical or dietary advice. Check with a health professional before making major changes to your diet or exercise.</p>
+<h2>Weather</h2>
+<p>Forecasts come from Apple Weather. <a href="https://developer.apple.com/weatherkit/data-source-attribution/">Data sources</a>.</p>
 
 <h2>Deleting your data</h2>
-<p>Profile → Privacy &amp; data → <strong>Delete all my data</strong> erases the data on your phone, your server account (with your challenge numbers and scan counts) and your purchase record at RevenueCat. If you are offline, it finishes the next time the app opens.</p>
+<p>Profile → Privacy &amp; data → <strong>Delete all my data</strong> erases the data on your phone, your server account (with your challenge numbers, usage counts and coaching week) and your purchase record at RevenueCat. If you are offline, it finishes the next time the app opens.</p>
 <p>Deleting your data does not cancel an App Store subscription. Cancel it in Settings → Apple ID → Subscriptions.</p>
 
 <h2>Children</h2>
